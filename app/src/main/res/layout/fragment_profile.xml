@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="24dp"
+    android:background="@color/background_dark"
+    android:gravity="center_horizontal">
+
+    <!-- Аватар пользователя -->
+    <ImageView
+        android:id="@+id/profileImageView"
+        android:layout_width="120dp"
+        android:layout_height="120dp"
+        android:layout_marginBottom="24dp"
+        android:background="@drawable/button_selector"
+        android:scaleType="centerCrop"
+        android:src="@android:drawable/ic_menu_gallery"
+        android:contentDescription="Фото профиля" />
+
+    <!-- Email пользователя -->
+    <TextView
+        android:id="@+id/emailTextView"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:textSize="18sp"
+        android:textColor="@color/text_primary"
+        android:layout_marginBottom="8dp"
+        android:textStyle="bold" />
+
+    <!-- Роль пользователя -->
+    <TextView
+        android:id="@+id/roleTextView"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:textSize="16sp"
+        android:textColor="@color/text_secondary"
+        android:layout_marginBottom="24dp" />
+
+    <!-- ID пользователя (для отладки) -->
+    <TextView
+        android:id="@+id/userIdTextView"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:textSize="12sp"
+        android:textColor="@color/text_secondary"
+        android:layout_marginBottom="32dp"
+        android:visibility="gone" />
+
+    <!-- Кнопка смены фото -->
+    <Button
+        android:id="@+id/changePhotoButton"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Сменить фото"
+        android:textColor="@color/text_primary"
+        android:backgroundTint="@color/accent_green"
+        android:layout_marginBottom="16dp" />
+
+    <!-- Кнопка сохранения фото -->
+    <Button
+        android:id="@+id/savePhotoButton"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Сохранить фото"
+        android:textColor="@color/text_primary"
+        android:backgroundTint="@color/success_green"
+        android:layout_marginBottom="32dp"
+        android:visibility="gone" />
+
+    <!-- Кнопка выхода -->
+    <Button
+        android:id="@+id/logoutButton"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Выйти"
+        android:textColor="@color/text_primary"
+        android:backgroundTint="@color/error_red" />
+
+</LinearLayout>

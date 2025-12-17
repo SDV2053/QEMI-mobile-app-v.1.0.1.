@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<selector xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <!-- Нажатая кнопка -->
+    <item android:state_pressed="true">
+        <shape android:shape="rectangle">
+            <solid android:color="@color/button_glow" />
+            <corners android:radius="12dp" />
+        </shape>
+    </item>
+
+    <!-- Кнопка с фокусом (при наведении мышью) -->
+    <item android:state_focused="true" android:state_hovered="true">
+        <shape android:shape="rectangle">
+            <solid android:color="@color/button_glow" />
+            <corners android:radius="12dp" />
+            <stroke android:width="2dp" android:color="@color/accent_green" />
+        </shape>
+    </item>
+
+    <!-- Кнопка с фокусом (без мыши) -->
+    <item android:state_focused="true">
+        <shape android:shape="rectangle">
+            <solid android:color="@color/button_glow" />
+            <corners android:radius="12dp" />
+        </shape>
+    </item>
+
+    <!-- Обычное состояние -->
+    <item>
+        <shape android:shape="rectangle">
+            <solid android:color="@color/button_secondary" />
+            <corners android:radius="12dp" />
+        </shape>
+    </item>
+
+</selector>

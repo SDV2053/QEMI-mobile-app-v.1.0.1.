@@ -1,0 +1,153 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <!-- ВСЕ РАЗРЕШЕНИЯ ДЛЯ ФОТО -->
+    <!-- Разрешение для камеры -->
+    <uses-permission android:name="android.permission.CAMERA" />
+
+    <!-- Разрешения для галереи -->
+    <uses-permission android:name="android.permission.READ_MEDIA_IMAGES" />
+    <uses-permission android:name="android.permission.READ_EXTERNAL_STORAGE"
+        android:maxSdkVersion="32" />
+    <uses-permission android:name="android.permission.WRITE_EXTERNAL_STORAGE"
+        android:maxSdkVersion="28" />
+
+    <!-- Для Android 14+ - разрешение на выбор фото -->
+    <uses-permission android:name="android.permission.READ_MEDIA_VISUAL_USER_SELECTED" />
+
+    <!-- Указываем, что камера не обязательна для работы приложения -->
+    <uses-feature android:name="android.hardware.camera" android:required="false" />
+    <uses-feature android:name="android.hardware.camera.any" android:required="false" />
+
+    <!-- Запросы для доступа к другим приложениям (Android 11+) -->
+    <queries>
+        <!-- Для камеры -->
+        <intent>
+            <action android:name="android.media.action.IMAGE_CAPTURE" />
+        </intent>
+        <!-- Для галереи -->
+        <intent>
+            <action android:name="android.intent.action.PICK" />
+            <data android:mimeType="image/*" />
+        </intent>
+        <!-- Для выбора файлов -->
+        <intent>
+            <action android:name="android.intent.action.GET_CONTENT" />
+            <data android:mimeType="image/*" />
+        </intent>
+        <!-- Для приложений, которые могут обрабатывать изображения -->
+        <intent>
+            <action android:name="android.intent.action.VIEW" />
+            <data android:mimeType="image/*" />
+        </intent>
+    </queries>
+
+    <application
+        android:allowBackup="true"
+        android:dataExtractionRules="@xml/data_extraction_rules"
+        android:fullBackupContent="@xml/backup_rules"
+        android:icon="@mipmap/ic_launcher"
+        android:label="@string/app_name"
+        android:roundIcon="@mipmap/ic_launcher_round"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.ITEnglishQuiz"
+        tools:targetApi="31">
+
+        <!-- FileProvider для работы с файлами и камерой -->
+        <provider
+            android:name="androidx.core.content.FileProvider"
+            android:authorities="${applicationId}.provider"
+            android:exported="false"
+            android:grantUriPermissions="true">
+            <meta-data
+                android:name="android.support.FILE_PROVIDER_PATHS"
+                android:resource="@xml/file_paths" />
+        </provider>
+
+        <!-- Экран входа (LAUNCHER) -->
+        <activity
+            android:name=".presentation.auth.LoginActivity"
+            android:exported="true"
+            android:theme="@style/Theme.ITEnglishQuiz">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+
+        <!-- Экран регистрации -->
+        <activity
+            android:name=".presentation.auth.RegistrationActivity"
+            android:exported="false"
+            android:theme="@style/Theme.ITEnglishQuiz" />
+
+        <!-- Главный экран -->
+        <activity
+            android:name=".presentation.main.MainActivity"
+            android:exported="false"
+            android:theme="@style/Theme.ITEnglishQuiz" />
+
+        <!-- Экран добавления слов -->
+        <activity
+            android:name=".presentation.words.AddWordActivity"
+            android:exported="false"
+            android:theme="@style/Theme.ITEnglishQuiz" />
+
+        <!-- Экран детальной информации о слове -->
+        <activity
+            android:name=".presentation.words.detail.WordDetailActivity"
+            android:exported="false"
+            android:theme="@style/Theme.ITEnglishQuiz" />
+
+        <!-- Экран редактирования слова -->
+        <activity
+            android:name=".presentation.words.edit.EditWordActivity"
+            android:exported="false"
+            android:theme="@style/Theme.ITEnglishQuiz" />
+
+        <!-- Экран управления тестами -->
+        <activity
+            android:name=".presentation.quiz.manage.ManageQuizzesActivity"
+            android:exported="false"
+            android:theme="@style/Theme.ITEnglishQuiz" />
+
+        <!-- Экран тестов -->
+        <activity
+            android:name=".presentation.quiz.QuizActivity"
+            android:exported="false"
+            android:theme="@style/Theme.ITEnglishQuiz" />
+
+        <!-- Экран грамматики -->
+        <activity
+            android:name=".presentation.grammar.GrammarRulesActivity"
+            android:exported="false"
+            android:theme="@style/Theme.ITEnglishQuiz" />
+
+        <!-- Экран создания теста -->
+        <activity
+            android:name=".presentation.quiz.CreateQuizActivity"
+            android:exported="false"
+            android:theme="@style/Theme.ITEnglishQuiz" />
+
+        <!-- Экран прохождения теста -->
+        <activity
+            android:name=".presentation.quiz.TakeQuizActivity"
+            android:exported="false"
+            android:theme="@style/Theme.ITEnglishQuiz" />
+
+        <!-- Экран результатов теста -->
+        <activity
+            android:name=".presentation.quiz.QuizResultsActivity"
+            android:exported="false"
+            android:theme="@style/Theme.ITEnglishQuiz" />
+
+        <!-- Экран списка тестов -->
+        <activity
+            android:name=".presentation.quiz.QuizListActivity"
+            android:exported="false"
+            android:theme="@style/Theme.ITEnglishQuiz" />
+
+    </application>
+
+</manifest>

@@ -1,0 +1,144 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.cardview.widget.CardView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/questionCard"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginBottom="16dp"
+    app:cardBackgroundColor="@color/card_background"
+    app:cardCornerRadius="8dp"
+    app:cardElevation="4dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="16dp">
+
+        <!-- Заголовок вопроса -->
+        <TextView
+            android:id="@+id/questionHeader"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Вопрос #"
+            android:textColor="@color/accent_green"
+            android:textSize="16sp"
+            android:textStyle="bold"
+            android:layout_marginBottom="8dp" />
+
+        <!-- Текст вопроса -->
+        <TextView
+            android:id="@+id/questionTextLabel"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Текст вопроса:"
+            android:textColor="@color/text_primary"
+            android:textSize="14sp" />
+
+        <EditText
+            android:id="@+id/questionTextEditText"
+            android:layout_width="399dp"
+            android:layout_height="55dp"
+            android:layout_marginTop="4dp"
+            android:layout_marginBottom="12dp"
+            android:backgroundTint="@color/accent_green"
+            android:hint="Введите вопрос"
+            android:inputType="text"
+            android:textColor="@color/text_primary"
+            android:textColorHint="@color/text_secondary" />
+
+        <!-- Тип вопроса -->
+        <TextView
+            android:id="@+id/questionTypeLabel"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Тип вопроса:"
+            android:textColor="@color/text_primary"
+            android:textSize="14sp" />
+
+        <Spinner
+            android:id="@+id/questionTypeSpinner"
+            android:layout_width="401dp"
+            android:layout_height="54dp"
+            android:layout_marginTop="4dp"
+            android:layout_marginBottom="12dp"
+            android:background="@drawable/button_selector" />
+
+        <!-- Варианты ответов -->
+        <TextView
+            android:id="@+id/optionsLabel"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Варианты ответов (каждый с новой строки):"
+            android:textColor="@color/text_primary"
+            android:textSize="14sp" />
+
+        <EditText
+            android:id="@+id/optionsEditText"
+            android:layout_width="match_parent"
+            android:layout_height="100dp"
+            android:layout_marginTop="4dp"
+            android:layout_marginBottom="12dp"
+            android:backgroundTint="@color/accent_green"
+            android:gravity="top"
+            android:hint="Вариант 1\nВариант 2\nВариант 3"
+            android:inputType="textMultiLine"
+            android:textColor="@color/text_primary"
+            android:textColorHint="@color/text_secondary" />
+
+        <!-- Правильный ответ -->
+        <TextView
+            android:id="@+id/correctAnswerLabel"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Правильный ответ:"
+            android:textColor="@color/text_primary"
+            android:textSize="14sp" />
+
+        <EditText
+            android:id="@+id/correctAnswerEditText"
+            android:layout_width="389dp"
+            android:layout_height="61dp"
+            android:layout_marginTop="4dp"
+            android:layout_marginBottom="12dp"
+            android:backgroundTint="@color/accent_green"
+            android:hint="Номер правильного варианта (1, 2, 3...)"
+            android:inputType="number"
+            android:textColor="@color/text_primary"
+            android:textColorHint="@color/text_secondary" />
+
+        <!-- Объяснение -->
+        <TextView
+            android:id="@+id/explanationLabel"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Объяснение (необязательно):"
+            android:textColor="@color/text_primary"
+            android:textSize="14sp" />
+
+        <EditText
+            android:id="@+id/explanationEditText"
+            android:layout_width="match_parent"
+            android:layout_height="60dp"
+            android:layout_marginTop="4dp"
+            android:backgroundTint="@color/accent_green"
+            android:gravity="top"
+            android:hint="Объяснение правильного ответа"
+            android:inputType="textMultiLine"
+            android:textColor="@color/text_primary"
+            android:textColorHint="@color/text_secondary" />
+
+        <!-- Кнопка удаления вопроса -->
+        <Button
+            android:id="@+id/deleteQuestionButton"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:background="@drawable/button_glow"
+            android:text="Удалить вопрос"
+            android:textColor="@color/error_red"
+            android:textSize="12sp" />
+
+    </LinearLayout>
+
+</androidx.cardview.widget.CardView>

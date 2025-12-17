@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <!-- Основная навигация -->
+    <group android:checkableBehavior="single">
+        <item
+            android:id="@+id/nav_words"
+            android:icon="@android:drawable/ic_menu_edit"
+            android:title="Словарь" />
+
+        <item
+            android:id="@+id/nav_quiz"
+            android:icon="@android:drawable/ic_menu_agenda"
+            android:title="Тесты" />
+
+        <item
+            android:id="@+id/nav_grammar"
+            android:icon="@android:drawable/ic_menu_info_details"
+            android:title="Грамматика" />
+
+        <item
+            android:id="@+id/nav_profile"
+            android:icon="@android:drawable/ic_menu_my_calendar"
+            android:title="Профиль" />
+    </group>
+
+    <!-- Админские функции (показываются только админу) -->
+    <group android:id="@+id/admin_group" android:visible="false">
+        <item
+            android:id="@+id/nav_add_word"
+            android:icon="@android:drawable/ic_menu_add"
+            android:title="Добавить слово" />
+
+        <item
+            android:id="@+id/nav_manage_tests"
+            android:icon="@android:drawable/ic_menu_manage"
+            android:title="Управление тестами" />
+    </group>
+
+</menu>

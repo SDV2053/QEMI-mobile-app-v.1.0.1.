@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="horizontal"
+    android:layout_marginBottom="8dp"
+    android:gravity="center_vertical">
+
+    <!-- Номер варианта -->
+    <TextView
+        android:id="@+id/answerNumber"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="1."
+        android:textColor="@color/text_primary"
+        android:textSize="14sp"
+        android:layout_marginEnd="8dp"
+        android:minWidth="24dp" />
+
+    <!-- Текст ответа -->
+    <EditText
+        android:id="@+id/answerEditText"
+        android:layout_width="346dp"
+        android:layout_height="66dp"
+        android:layout_marginEnd="8dp"
+        android:layout_weight="1"
+        android:backgroundTint="@color/accent_green"
+        android:hint="Введите вариант ответа"
+        android:inputType="text"
+        android:textColor="@color/text_primary"
+        android:textColorHint="@color/text_secondary" />
+
+    <!-- Кнопка удаления ответа -->
+    <Button
+        android:id="@+id/removeAnswerButton"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:background="?attr/selectableItemBackgroundBorderless"
+        android:text="✕"
+        android:textColor="@color/error_red"
+        android:textSize="16sp"
+        android:minWidth="48dp" />
+
+</LinearLayout>

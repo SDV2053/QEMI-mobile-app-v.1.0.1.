@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="16dp"
+    android:background="@color/background_dark">
+
+    <!-- Кнопка добавления слова (только для админа) -->
+    <Button
+        android:id="@+id/addWordButton"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="@string/add_word_button"
+        android:textColor="@color/text_primary"
+        android:backgroundTint="@color/accent_green"
+        android:layout_marginBottom="16dp"/>
+
+    <!-- Кнопка начала викторины -->
+    <Button
+        android:id="@+id/startQuizButton"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="@string/start_quiz_button"
+        android:textColor="@color/text_primary"
+        android:backgroundTint="@color/accent_green"
+        android:layout_marginBottom="16dp"/>
+
+    <!-- RecyclerView для списка слов -->
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/wordsRecyclerView"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:visibility="gone"/>
+
+    <!-- Текст при пустом списке -->
+    <TextView
+        android:id="@+id/emptyTextView"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="@string/empty_word_list"
+        android:textColor="@color/text_primary"
+        android:textSize="18sp"
+        android:gravity="center"
+        android:padding="32dp"
+        android:visibility="visible"/>
+
+</LinearLayout>

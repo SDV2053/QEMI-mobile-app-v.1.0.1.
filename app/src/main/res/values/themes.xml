@@ -1,0 +1,92 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <style name="Theme.ITEnglishQuiz" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/button_secondary</item>
+        <item name="colorPrimaryVariant">@color/button_glow</item>
+        <item name="colorOnPrimary">@color/text_primary</item>
+        <item name="colorSecondary">@color/accent_green</item>
+        <item name="colorSecondaryVariant">@color/accent_green</item>
+        <item name="colorOnSecondary">@color/black</item>
+        <item name="android:windowBackground">@color/background_dark</item>
+        <item name="android:statusBarColor">@color/background_dark</item>
+        <item name="android:navigationBarColor">@color/background_dark</item>
+        <item name="android:windowLightStatusBar">false</item>
+
+        <!-- ВАЖНО: Отключаем стандартный ActionBar -->
+        <item name="windowActionBar">false</item>
+        <item name="windowNoTitle">true</item>
+
+        <!-- Стили для кнопок -->
+        <item name="materialButtonStyle">@style/Widget.App.Button</item>
+
+        <!-- Стиль для Toolbar -->
+        <item name="toolbarStyle">@style/Widget.App.Toolbar</item>
+
+        <!-- Для MaterialToolbar -->
+        <item name="actionBarTheme">@style/ThemeOverlay.MaterialComponents.Dark</item>
+
+        <!-- Стили для спиннеров -->
+        <item name="spinnerStyle">@style/SpinnerStyle</item>
+        <item name="android:spinnerItemStyle">@style/SpinnerItemStyle</item>
+        <item name="android:spinnerDropDownItemStyle">@style/SpinnerDropDownStyle</item>
+
+        <!-- Добавляем поддержку SearchView и Chip -->
+        <item name="searchViewStyle">@style/DarkSearchView</item>
+        <item name="chipStyle">@style/DarkFilterChip</item>
+    </style>
+
+    <style name="Widget.App.Button" parent="Widget.MaterialComponents.Button">
+        <item name="android:background">@drawable/button_glow</item>
+        <item name="android:textColor">@color/text_primary</item>
+        <item name="android:padding">16dp</item>
+        <item name="cornerRadius">12dp</item>
+        <item name="android:elevation">4dp</item>
+    </style>
+
+    <style name="Widget.App.Toolbar" parent="Widget.MaterialComponents.Toolbar">
+        <item name="android:background">@color/button_secondary</item>
+        <item name="titleTextColor">@color/text_primary</item>
+        <item name="subtitleTextColor">@color/text_secondary</item>
+    </style>
+
+    <!-- Стиль для SearchView -->
+    <style name="DarkSearchView" parent="Widget.AppCompat.SearchView">
+        <item name="android:background">@color/button_secondary</item>
+        <item name="android:textColor">@color/text_primary</item>
+        <item name="android:textColorHint">@color/text_secondary</item>
+        <item name="queryBackground">@color/background_dark</item>
+        <item name="closeIcon">@drawable/ic_close</item>
+        <item name="searchIcon">@drawable/ic_search</item>
+        <item name="android:iconifiedByDefault">false</item>
+    </style>
+
+    <!-- Стиль для Chip -->
+    <style name="DarkFilterChip" parent="Widget.MaterialComponents.Chip.Choice">
+        <item name="chipBackgroundColor">@color/button_secondary</item>
+        <item name="chipStrokeColor">@color/border_color</item>
+        <item name="chipStrokeWidth">1dp</item>
+        <item name="android:textColor">@color/text_primary</item>
+        <item name="checkedIcon">@drawable/ic_check</item>
+        <item name="checkedIconVisible">true</item>
+        <item name="android:checkable">true</item>
+    </style>
+
+    <!-- Стиль для Spinner -->
+    <style name="SpinnerStyle" parent="Widget.AppCompat.Spinner">
+        <item name="android:textColor">@color/text_primary</item>
+        <item name="android:background">@drawable/button_selector</item>
+        <item name="android:popupBackground">@color/white</item>
+    </style>
+
+    <!-- Стиль для элементов Spinner -->
+    <style name="SpinnerItemStyle" parent="Widget.AppCompat.TextView.SpinnerItem">
+        <item name="android:textColor">@color/text_primary</item>
+    </style>
+
+    <!-- Стиль для выпадающих элементов Spinner -->
+    <style name="SpinnerDropDownStyle" parent="Widget.AppCompat.DropDownItem.Spinner">
+        <item name="android:textColor">@color/black</item>
+        <item name="android:background">@color/white</item>
+    </style>
+
+</resources>

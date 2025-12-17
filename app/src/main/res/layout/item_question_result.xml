@@ -1,0 +1,113 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.cardview.widget.CardView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginBottom="12dp"
+    app:cardBackgroundColor="@color/card_background"
+    app:cardCornerRadius="8dp"
+    app:cardElevation="4dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="16dp">
+
+        <!-- Статус вопроса -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:layout_marginBottom="8dp">
+
+            <!-- Иконка статуса -->
+            <ImageView
+                android:id="@+id/statusIcon"
+                android:layout_width="24dp"
+                android:layout_height="24dp"
+                android:layout_marginEnd="8dp"
+                android:src="@android:drawable/ic_menu_help" />
+
+            <!-- Номер вопроса -->
+            <TextView
+                android:id="@+id/questionNumber"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="Вопрос #1"
+                android:textColor="@color/text_primary"
+                android:textSize="16sp"
+                android:textStyle="bold" />
+
+        </LinearLayout>
+
+        <!-- Текст вопроса -->
+        <TextView
+            android:id="@+id/questionText"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="12dp"
+            android:text="Текст вопроса"
+            android:textColor="@color/text_primary"
+            android:textSize="14sp" />
+
+        <!-- Ответ пользователя -->
+        <TextView
+            android:id="@+id/userAnswerLabel"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Ваш ответ:"
+            android:textColor="@color/text_secondary"
+            android:textSize="12sp" />
+
+        <TextView
+            android:id="@+id/userAnswerText"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="8dp"
+            android:text="Ответ пользователя"
+            android:textColor="@color/error_red"
+            android:textSize="14sp" />
+
+        <!-- Правильный ответ -->
+        <TextView
+            android:id="@+id/correctAnswerLabel"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Правильный ответ:"
+            android:textColor="@color/text_secondary"
+            android:textSize="12sp" />
+
+        <TextView
+            android:id="@+id/correctAnswerText"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="8dp"
+            android:text="Правильный ответ"
+            android:textColor="@color/success_green"
+            android:textSize="14sp" />
+
+        <!-- Объяснение (если есть) -->
+        <TextView
+            android:id="@+id/explanationLabel"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Объяснение:"
+            android:textColor="@color/text_secondary"
+            android:textSize="12sp"
+            android:visibility="gone" />
+
+        <TextView
+            android:id="@+id/explanationText"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Объяснение правильного ответа"
+            android:textColor="@color/text_secondary"
+            android:textSize="12sp"
+            android:fontStyle="italic"
+            android:visibility="gone" />
+
+    </LinearLayout>
+
+</androidx.cardview.widget.CardView>
